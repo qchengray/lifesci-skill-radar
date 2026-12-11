@@ -1,18 +1,18 @@
 # 每日雷达 / Daily radar
 
-北京时间 **2026-12-10**｜GitHub 星数采集成功：12/12。
-[原始快照](../snapshots/2026-12-10.json) · [周报和月报](../reports/README.md)
+北京时间 **2026-12-11**｜GitHub 星数采集成功：12/12。
+[原始快照](../snapshots/2026-12-11.json) · [周报和月报](../reports/README.md)
 
 | 排名 | 来源 | 类型 | 来源归属 | 星数 | Δ1日 | Δ7日 | 排名↑ | 最近推送 (UTC) | 状态 |
 |---:|---|---|---|---:|---:|---:|---:|---|---|
-| 1 | [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | Marketplace | 上游 | 677 | 0 | +10 | 0 | 2026-11-20 | ok |
+| 1 | [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | Marketplace | 上游 | 677 | 0 | +7 | 0 | 2026-11-20 | ok |
 | 2 | [molstar/VSCoding-Sequence](https://github.com/molstar/VSCoding-Sequence) | Extension | 上游 | 131 | 0 | +1 | 0 | 2026-11-21 | ok |
-| 3 | [galaxyproject/galaxy-mcp](https://github.com/galaxyproject/galaxy-mcp) | MCP | 上游 | 41 | 0 | 0 | 0 | 2026-12-09 | ok |
+| 3 | [galaxyproject/galaxy-mcp](https://github.com/galaxyproject/galaxy-mcp) | MCP | 上游 | 41 | 0 | 0 | 0 | 2026-12-11 | ok |
 | 4 | [Delphine-L/claude_global](https://github.com/Delphine-L/claude_global) | Skill | 社区 | 23 | 0 | 0 | 0 | 2026-11-05 | ok |
 | 5 | [MCPmed/GEOmcp](https://github.com/MCPmed/GEOmcp) | MCP | 社区 | 18 | 0 | 0 | 0 | 2026-04-20 | ok |
 | 6 | [rcsb/rcsb-mcp](https://github.com/rcsb/rcsb-mcp) | MCP | 上游 | 14 | 0 | +1 | 0 | 2026-10-23 | ok |
-| 7 | [seqeralabs/nextflow-plugin](https://github.com/seqeralabs/nextflow-plugin) | Plugin | 上游 | 10 | 0 | 0 | 0 | 2026-12-02 | ok |
-| 8 | [galaxyproject/galaxy-skills](https://github.com/galaxyproject/galaxy-skills) | Skill | 上游 | 8 | 0 | +1 | 0 | 2026-12-03 | ok |
+| 7 | [seqeralabs/nextflow-plugin](https://github.com/seqeralabs/nextflow-plugin) | Plugin | 上游 | 11 | +1 | +1 | 0 | 2026-12-10 | ok |
+| 8 | [galaxyproject/galaxy-skills](https://github.com/galaxyproject/galaxy-skills) | Skill | 上游 | 8 | 0 | 0 | 0 | 2026-12-03 | ok |
 | 9 | [smaniches/uniprot-mcp](https://github.com/smaniches/uniprot-mcp) | MCP | 社区 | 4 | 0 | +1 | 0 | 2026-12-08 | ok |
 | 10 | [mahynotch/chimerax-mcp](https://github.com/mahynotch/chimerax-mcp) | MCP | 社区 | 3 | 0 | 0 | 0 | 2026-04-02 | ok |
 | 11 | [CoChatAI/europepmc-mcp-server](https://github.com/CoChatAI/europepmc-mcp-server) | MCP | 社区 | 1 | 0 | 0 | 0 | 2026-08-08 | ok |
