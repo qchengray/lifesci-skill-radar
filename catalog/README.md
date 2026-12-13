@@ -1,11 +1,11 @@
 # 每日雷达 / Daily radar
 
-北京时间 **2026-12-12**｜GitHub 星数采集成功：12/12。
-[原始快照](../snapshots/2026-12-12.json) · [周报和月报](../reports/README.md)
+北京时间 **2026-12-13**｜GitHub 星数采集成功：12/12。
+[原始快照](../snapshots/2026-12-13.json) · [周报和月报](../reports/README.md)
 
 | 排名 | 来源 | 类型 | 来源归属 | 星数 | Δ1日 | Δ7日 | 排名↑ | 最近推送 (UTC) | 状态 |
 |---:|---|---|---|---:|---:|---:|---:|---|---|
-| 1 | [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | Marketplace | 上游 | 677 | 0 | +6 | 0 | 2026-11-20 | ok |
+| 1 | [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | Marketplace | 上游 | 677 | 0 | +3 | 0 | 2026-11-20 | ok |
 | 2 | [molstar/VSCoding-Sequence](https://github.com/molstar/VSCoding-Sequence) | Extension | 上游 | 131 | 0 | +1 | 0 | 2026-11-21 | ok |
 | 3 | [galaxyproject/galaxy-mcp](https://github.com/galaxyproject/galaxy-mcp) | MCP | 上游 | 41 | 0 | 0 | 0 | 2026-12-11 | ok |
 | 4 | [Delphine-L/claude_global](https://github.com/Delphine-L/claude_global) | Skill | 社区 | 23 | 0 | 0 | 0 | 2026-11-05 | ok |
