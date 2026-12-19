@@ -1,0 +1,114 @@
+{
+  "day_beijing": "2026-12-19",
+  "observations": {
+    "CoChatAI/europepmc-mcp-server": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:26+00:00",
+      "pushed_at": "2026-08-08T21:28:45Z",
+      "repo_id": 1241999985,
+      "stars": 1,
+      "status": "ok"
+    },
+    "Delphine-L/claude_global": {
+      "archived": false,
+      "license": null,
+      "observed_at": "2026-12-19T05:23:22+00:00",
+      "pushed_at": "2026-11-05T20:37:09Z",
+      "repo_id": 1119838478,
+      "stars": 23,
+      "status": "ok"
+    },
+    "MCPmed/GEOmcp": {
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "observed_at": "2026-12-19T05:23:24+00:00",
+      "pushed_at": "2026-04-20T09:47:39Z",
+      "repo_id": 1008358029,
+      "stars": 18,
+      "status": "ok"
+    },
+    "anthropics/life-sciences": {
+      "archived": false,
+      "license": null,
+      "observed_at": "2026-12-19T05:23:22+00:00",
+      "pushed_at": "2026-12-18T19:09:26Z",
+      "repo_id": 1078537919,
+      "stars": 687,
+      "status": "ok"
+    },
+    "fmdelgado/biodatafinder": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:23+00:00",
+      "pushed_at": "2026-09-24T12:54:08Z",
+      "repo_id": 1385498623,
+      "stars": 0,
+      "status": "ok"
+    },
+    "galaxyproject/galaxy-mcp": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:23+00:00",
+      "pushed_at": "2026-12-17T17:48:55Z",
+      "repo_id": 954367447,
+      "stars": 41,
+      "status": "ok"
+    },
+    "galaxyproject/galaxy-skills": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:23+00:00",
+      "pushed_at": "2026-12-16T19:12:13Z",
+      "repo_id": 1118490056,
+      "stars": 8,
+      "status": "ok"
+    },
+    "mahynotch/chimerax-mcp": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:25+00:00",
+      "pushed_at": "2026-04-02T17:54:05Z",
+      "repo_id": 1199746148,
+      "stars": 3,
+      "status": "ok"
+    },
+    "molstar/VSCoding-Sequence": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:25+00:00",
+      "pushed_at": "2026-11-21T14:56:33Z",
+      "repo_id": 429878295,
+      "stars": 131,
+      "status": "ok"
+    },
+    "rcsb/rcsb-mcp": {
+      "archived": false,
+      "license": "MIT",
+      "observed_at": "2026-12-19T05:23:24+00:00",
+      "pushed_at": "2026-10-23T19:45:02Z",
+      "repo_id": 1271671789,
+      "stars": 15,
+      "status": "ok"
+    },
+    "seqeralabs/nextflow-plugin": {
+      "archived": false,
+      "license": "Apache-2.0",
+      "observed_at": "2026-12-19T05:23:22+00:00",
+      "pushed_at": "2026-12-17T15:12:27Z",
+      "repo_id": 1411674852,
+      "stars": 12,
+      "status": "ok"
+    },
+    "smaniches/uniprot-mcp": {
+      "archived": false,
+      "license": "Apache-2.0",
+      "observed_at": "2026-12-19T05:23:25+00:00",
+      "pushed_at": "2026-12-14T14:07:25Z",
+      "repo_id": 1214861371,
+      "stars": 4,
+      "status": "ok"
+    }
+  },
+  "schema": 1
+}
