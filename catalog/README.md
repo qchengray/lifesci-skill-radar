@@ -1,17 +1,17 @@
 # 每日雷达 / Daily radar
 
-北京时间 **2026-12-23**｜GitHub 星数采集成功：12/12。
-[原始快照](../snapshots/2026-12-23.json) · [周报和月报](../reports/README.md)
+北京时间 **2026-12-24**｜GitHub 星数采集成功：12/12。
+[原始快照](../snapshots/2026-12-24.json) · [周报和月报](../reports/README.md)
 
 | 排名 | 来源 | 类型 | 来源归属 | 星数 | Δ1日 | Δ7日 | 排名↑ | 最近推送 (UTC) | 状态 |
 |---:|---|---|---|---:|---:|---:|---:|---|---|
-| 1 | [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | Marketplace | 上游 | 697 | +2 | +17 | 0 | 2026-12-22 | ok |
+| 1 | [anthropics/life-sciences](https://github.com/anthropics/life-sciences) | Marketplace | 上游 | 700 | +3 | +18 | 0 | 2026-12-22 | ok |
 | 2 | [molstar/VSCoding-Sequence](https://github.com/molstar/VSCoding-Sequence) | Extension | 上游 | 131 | 0 | 0 | 0 | 2026-11-21 | ok |
-| 3 | [galaxyproject/galaxy-mcp](https://github.com/galaxyproject/galaxy-mcp) | MCP | 上游 | 41 | 0 | 0 | 0 | 2026-12-22 | ok |
+| 3 | [galaxyproject/galaxy-mcp](https://github.com/galaxyproject/galaxy-mcp) | MCP | 上游 | 41 | 0 | 0 | 0 | 2026-12-23 | ok |
 | 4 | [Delphine-L/claude_global](https://github.com/Delphine-L/claude_global) | Skill | 社区 | 23 | 0 | 0 | 0 | 2026-11-05 | ok |
 | 5 | [MCPmed/GEOmcp](https://github.com/MCPmed/GEOmcp) | MCP | 社区 | 18 | 0 | 0 | 0 | 2026-04-20 | ok |
 | 6 | [rcsb/rcsb-mcp](https://github.com/rcsb/rcsb-mcp) | MCP | 上游 | 15 | 0 | 0 | 0 | 2026-10-23 | ok |
-| 6 | [seqeralabs/nextflow-plugin](https://github.com/seqeralabs/nextflow-plugin) | Plugin | 上游 | 15 | +1 | +3 | +1 | 2026-12-17 | ok |
+| 6 | [seqeralabs/nextflow-plugin](https://github.com/seqeralabs/nextflow-plugin) | Plugin | 上游 | 15 | 0 | +3 | 0 | 2026-12-17 | ok |
 | 8 | [galaxyproject/galaxy-skills](https://github.com/galaxyproject/galaxy-skills) | Skill | 上游 | 8 | 0 | 0 | 0 | 2026-12-16 | ok |
 | 9 | [smaniches/uniprot-mcp](https://github.com/smaniches/uniprot-mcp) | MCP | 社区 | 4 | 0 | 0 | 0 | 2026-12-21 | ok |
 | 10 | [mahynotch/chimerax-mcp](https://github.com/mahynotch/chimerax-mcp) | MCP | 社区 | 3 | 0 | 0 | 0 | 2026-04-02 | ok |
